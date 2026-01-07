@@ -1,0 +1,69 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background-color: rgba(245, 245, 245, 1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(245, 245, 245, 1);
+    padding: 24px 160px;
+    align-items: center;
+}
+
+/*  Common class */
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.my-btn {
+    border-radius: 8px;
+    align-items: center;
+    padding: 15px 30px;
+    border: 1px solid #006A50;
+    color: rgba(0, 106, 80, 1);
+    background-color: white;
+}
+
+/* hero section  */
+.hero-parant {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(198, 228, 214, 1);
+    padding: 80px 100px;
+    border-radius: 24px;
+    align-items: center;
+    gap: 64px;
+    margin-top: 20px;
+}
+
+.hero-parant h2 {
+    color: rgba(14, 14, 14, 0.5);
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.hero-parant p {
+    color: rgba(14, 14, 14, 1);
+    font-style: Bold;
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    
+}
+
+.hero-parant .my-btn {
+    border-radius: 8px;
+    background: rgba(0, 106, 80, 1);
+    color: rgba(255, 255, 255, 1);
+    font-style: SemiBold;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 17px 34px;
+}
