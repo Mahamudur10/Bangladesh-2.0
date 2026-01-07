@@ -3,6 +3,10 @@
     margin: 0;
 }
 
+body {
+    background-color: rgba(245, 245, 245, 1);
+}
+
 header {
     background-color: rgba(245, 245, 245, 1);
 }
@@ -35,11 +39,15 @@ nav {
     display: flex;
     justify-content: space-between;
     background-color: rgba(198, 228, 214, 1);
-    padding: 80px 100px;
     border-radius: 24px;
     align-items: center;
     gap: 64px;
     margin-top: 20px;
+}
+
+.hero-parant .hero-left {
+    width: 622PX;
+    margin: 117px 0px 117px 60px;
 }
 
 .hero-parant h2 {
@@ -55,7 +63,7 @@ nav {
     font-size: 56px;
     font-weight: 700;
     margin-bottom: 24px;
-    
+
 }
 
 .hero-parant .my-btn {
@@ -66,4 +74,133 @@ nav {
     font-size: 18px;
     font-weight: 600;
     padding: 17px 34px;
+}
+
+/* pillar section */
+.Pillars-of-bangladesh-parent {
+    margin-top: 80px;
+}
+
+.Pillars-of-bangladesh-parent h2 {
+    margin-bottom: 32px;
+    color: rgba(14, 14, 14, 1);
+    font-style: Bold;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.pillar-card-parent {
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+
+}
+
+.pillar-card {
+    max-width: 302px;
+    padding: 24px;
+
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 1);
+}
+
+.pillar-card img {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+}
+
+.pillar-card h4 {
+    margin-bottom: 12px;
+    color: rgba(14, 14, 14, 0.8);
+    font-style: Bold;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.pillar-card p {
+    color: rgba(14, 14, 14, 0.7);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Recent News */
+
+.Recent-news {
+    margin-top: 80px;
+}
+
+.recent-news-head h2 {
+    color: rgba(14, 14, 14, 1);
+    font-style: Bold;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.recent-news-head p {
+    color: rgba(14, 14, 14, 0.7);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: 30px;
+}
+
+.recent-news-box {
+    display: flex;
+    gap: 32px;
+    padding: 48px;
+    margin-bottom: 24px;
+}
+
+.recent-news-parent .recent-news-box {
+    padding: 48px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 1);
+
+}
+
+.rn-left img {
+    max-width: 408px;
+    border-radius: 24px;
+}
+
+.rn-right h3 {
+    color: rgba(14, 14, 14, 0.8);
+    font-style: Bold;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.rn-right img {
+    display: block;
+    width: 134px;
+    margin-bottom: 12px;
+}
+
+.rn-right span {
+    color: rgba(14, 14, 14, 0.7);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.rn-right p {
+    color: rgba(14, 14, 14, 0.7);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-top: 12px;
+}
+
+.rn-right .r-btn {
+    margin-top: 32px;
+    border-radius: 8px;
+    color: rgba(255, 255, 255, 1);
+    background: rgba(0, 106, 80, 1);
+    font-style: SemiBold;
+    font-size: 18px;
+    font-weight: 600;
 }
